@@ -25,7 +25,7 @@ export default function RouteLoadingOverlay() {
       const href = link.getAttribute("href") || link.getAttribute("data-navigation-href");
       if (!href) return;
       const url = new URL(href, window.location.href);
-      if (url.origin !== window.location.origin || url.pathname.startsWith("/admin")) return;
+      if (url.origin !== window.location.origin) return;
       if (url.pathname + url.search === routeKey) return;
       setSlow(false);
       setTarget(url.pathname + url.search);

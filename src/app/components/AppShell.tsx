@@ -20,13 +20,10 @@ import ZaryaPreloader from "./ZaryaPreloader";
 
 export default function AppShell({ children }: { children: React.ReactNode }) {
   const pathname = usePathname();
-  const isAdmin = pathname?.startsWith("/admin") || pathname?.startsWith("/dashboard");
   const isPreloaderPreview = pathname === "/preloader";
 
   // The admin dashboard brings its own auth/layout/chrome (see src/app/admin) —
   // it doesn't need the storefront's cart/wishlist/footer/whatsapp float.
-  if (isAdmin) return <>{children}</>;
-
   // Keep the preview isolated so it can mount its own replayable loader.
   if (isPreloaderPreview) return <>{children}</>;
 

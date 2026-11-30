@@ -28,7 +28,8 @@ export default function LoginPage() {
       // console.log("User Data in Login", userData)
       await mergeCart();
       if (userData?.role === "admin") {
-        router.push("/admin");
+        const dashboardUrl = process.env.NEXT_PUBLIC_DASHBOARD_URL || "https://zarya-ecommerce-dashboard1.vercel.app";
+        window.location.href = dashboardUrl;
       } else {
         router.push("/");
       }

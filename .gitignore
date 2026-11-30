@@ -12,6 +12,8 @@
 
 
 /backend
+/dashboard
+/zarya-react
 /.tmp-chrome-quickadd
 /.tmp-edge-quickadd
 

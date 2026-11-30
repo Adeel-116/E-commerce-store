@@ -9,7 +9,7 @@ import CustomerTrustBar from "./components/CustomerTrustBar";
 export default function Template({ children }: { children: React.ReactNode }) {
   const pathname = usePathname();
   const isHome = pathname === "/";
-  const showStoreFooter = !pathname.startsWith("/admin") && !pathname.startsWith("/checkout");
+  const showStoreFooter = !pathname.startsWith("/checkout");
 
   return <>{children}{isHome && <PremiumTestimonials />}{isHome && <WhatsAppChannel />}{showStoreFooter && <><CustomerTrustBar /><PremiumFooter /></>}</>;
 }

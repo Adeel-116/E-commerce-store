@@ -1173,12 +1173,8 @@
         background: var(--gold-accent);
         border-radius: 999px;
     }
-    .shop-inner-title {
-        font-size: 26px;
-    }
-    .price-current {
-        font-size: 28px;
-    }
+    .shop-inner-title { font-size: 24px; line-height: 1.15; margin-bottom: 8px; }
+    .price-current { font-size: 24px; }
     .shop-inner-discount-tag {
         font-size: 12px;
         padding: 6px 11px;
@@ -1253,6 +1249,24 @@
     }
 }
 
+@media (max-width: 768px) {
+    .shop-inner-right-container { padding-block: 0; }
+    .shop-inner-size-price { gap: 14px; padding: 12px 0 6px; }
+    .shop-inner-size-selector { gap: 7px; }
+    .shop-inner-size-label { font-size: 12px; }
+    .shop-inner-size-pill { min-height: 34px; padding: 7px 12px; font-size: 12px; }
+    .shop-inner-info-box { padding: 10px 12px; gap: 8px; margin-top: 10px; }
+    .qty-block { gap: 8px; margin-top: 14px; }
+    .shop-inner-qty-control,
+    .add-to-cart-btn,
+    .checkout-btn,
+    .vto-launch { min-height: 44px; height: 44px; }
+    .shop-inner-guarantee { margin-top: 10px; font-size: 11px; }
+    .order-timeline { margin-top: 16px; padding: 10px 6px; gap: 6px; }
+    .order-timeline-step { font-size: 10px; }
+    .order-timeline-icon { width: 28px; height: 28px; }
+}
+
 @media (max-width: 480px) {
     .shop-inner-page-container {
         padding: 0 16px 32px 16px;
@@ -1293,12 +1307,8 @@
     .shop-inner-title {
         font-size: 22px;
     }
-    .shop-inner-description {
-        font-size: 14px;
-    }
-    .price-current {
-        font-size: 26px;
-    }
+    .shop-inner-description { font-size: 13px; line-height: 1.5; }
+    .price-current { font-size: 22px; }
     .price-box-container {
         gap: 10px;
     }
@@ -1310,12 +1320,8 @@
         height: 68px;
     }
     .shop-inner-urgency-row,
-    .shop-inner-viewers-row {
-        font-size: 12px;
-    }
-    .shop-inner-info-row {
-        font-size: 12.5px;
-    }
+    .shop-inner-viewers-row { font-size: 11px; padding: 5px 9px; }
+    .shop-inner-info-row { font-size: 11.5px; }
     .similar-products-heading p {
         font-size: 13px;
     }

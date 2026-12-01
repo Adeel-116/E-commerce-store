@@ -53,4 +53,16 @@
         min-height: 50px;
         font-size: 12px
     }
+
+    .add-to-cart-btn,
+    .checkout-btn,
+    .shop-inner-whatsapp-order,
+    .vto-launch {
+        width: 100%;
+        padding-inline: 12px;
+        font-size: 11px;
+        letter-spacing: .04em;
+    }
+
+    .shop-inner-size-guide-btn { font-size: 12px; }
 }

@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Blue floral maxi — 3D prototype</title>
+  <style>
+    *{box-sizing:border-box}body{margin:0;background:#f6f5f0;color:#243c32;font-family:system-ui,sans-serif}main{max-width:1200px;margin:auto;padding:26px}header{display:flex;justify-content:space-between;align-items:center;gap:20px}a{color:inherit}h1{font-family:Georgia,serif;font-weight:400;font-size:36px;margin:12px 0}small{letter-spacing:2px;font-size:10px}p{line-height:1.7;color:#68766b}#stage{height: min(72vh,760px);min-height:380px;background:radial-gradient(ellipse at center,#fffef9,#e5e8e0);border-radius:20px;position:relative;overflow:hidden;margin:20px 0}canvas{display:block;width:100%;height:100%;touch-action:none}.hint{position:absolute;bottom:15px;left:0;right:0;text-align:center;font-size:12px;color:#667569;pointer-events:none}.toolbar{display:flex;gap:10px;flex-wrap:wrap}button,.download{border:1px solid #cad3c6;background:white;color:#243c32;border-radius:8px;padding:12px 18px;font:inherit;font-size:13px;cursor:pointer}.download{background:#304d3a;color:white;text-decoration:none;margin-left:auto}button[aria-pressed=true]{background:#dce5d6}button:focus-visible,a:focus-visible{outline:3px solid #8cac74;outline-offset:3px}#status{font-size:13px}#fallback{display:none;max-height:100%;max-width:100%;margin:auto}.note{font-size:13px;max-width:850px}@media(max-width:600px){main{padding:18px}h1{font-size:28px}header{align-items:flex-start}header a{font-size:12px}#stage{height:62dvh;min-height:360px}.download{margin-left:0}}
+  </style>
+  <script type="importmap">{"imports":{"three":"./vendor/three.module.js"}}</script>
+</head>
+<body><main>
+  <header><div><small>ZARYA STYLE / 3D SAMPLE</small><h1>Blue &amp; ivory floral maxi</h1></div><a href="/try-on">Back to camera try-on</a></header>
+  <p>A first look at the dress in three dimensions.</p>
+  <div id="stage" aria-label="Interactive 3D dress preview"><img id="fallback" src="../blue-floral-maxi.png" alt="Blue floral maxi reference"><div class="hint">Drag to rotate · pinch or scroll to zoom</div></div>
+  <div class="toolbar"><button id="front">Front</button><button id="side">Side</button><button id="back">Back</button><button id="neckline">Neckline detail</button><button id="spin" aria-pressed="false">Auto rotate</button><button id="wire" aria-pressed="false">Show mesh</button><a class="download" href="./blue-floral-maxi.glb" download>Download 3D model (.glb)</a></div>
+  <p id="status" role="status">Loading the 3D sample…</p>
+  <p class="note">Prototype based on the existing front image. The back, depth and proportions are approximate. The dupatta is excluded. This sample shows the garment shape; camera fitting, articulated sleeves and fabric simulation need further work.</p>
+  <script type="module" src="./viewer.js"></script>
+</main></body></html>

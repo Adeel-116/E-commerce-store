@@ -105,7 +105,7 @@ export default function ZaryaPreloader({ children, waitForHero = false, alwaysSh
       finishTimeline
         .to(counter, { value: 100, duration: reducedMotion ? 0 : 0.75, ease: "power2.inOut", onUpdate: updateCount })
         .to(logoPaths, {
-          fill: "#f7f2e8",
+          fill: "#1c1c1c",
           stroke: "rgba(208, 164, 78, 0)",
           duration: reducedMotion ? 0 : 0.75,
           ease: "power2.inOut",

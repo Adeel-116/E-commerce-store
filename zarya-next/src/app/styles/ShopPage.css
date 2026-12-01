@@ -727,6 +727,16 @@
     gap: 24px 20px;
 }
 
+/* Slightly narrower desktop grid keeps product cards from feeling oversized
+   on wide monitors; mobile/tablet breakpoints below remain unchanged. */
+@media (min-width: 1201px) {
+    .shop-page__grid {
+        width: min(100%, 1320px);
+        margin-inline: auto;
+        gap: 22px 18px;
+    }
+}
+
 /* ---- List view ---- */
 .shop-page__grid.shop-page__grid--list {
     grid-template-columns: 1fr;

@@ -64,6 +64,16 @@
   padding: 0;
 }
 
+/* Keep desktop cards visually compact on wide screens without changing the
+   mobile grid contract below. */
+@media (min-width: 1200px) {
+  .cg-grid {
+    width: min(100%, 1360px);
+    margin-inline: auto;
+    gap: 24px;
+  }
+}
+
 /* ═══════════════════════════════════════════
    CARD  — base (desktop)
 ═══════════════════════════════════════════ */

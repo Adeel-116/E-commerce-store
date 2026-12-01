@@ -118,6 +118,7 @@ export default function ProductDetailClient({
   const [similarProductsLoading, setSimilarProductsLoading] = useState(Boolean(initialProduct));
 
   const [activeImage, setActiveImage] = useState(0);
+  const [mainImageLoading, setMainImageLoading] = useState(true);
   const [quantity, setQuantity] = useState(1);
   const [selectedSize, setSelectedSize] = useState<string | null>(
     initialProduct?.sizes?.[0] ?? null,
@@ -125,6 +126,10 @@ export default function ProductDetailClient({
   const [selectedColor, setSelectedColor] = useState<string | null>(
     initialProduct?.colors?.find(isRealColor)?.name ?? null,
   );
+
+  useEffect(() => {
+    setMainImageLoading(true);
+  }, [activeImage, selectedColor]);
 
   const hasStitchingOptions = !!(
     initialProduct?.isStitched && initialProduct?.isUnstitched
@@ -527,6 +532,9 @@ export default function ProductDetailClient({
               )}
 
               <div className="shop-inner-fixed-image-wrap">
+                {mainImageLoading && (
+                  <div className="shop-inner-image-shimmer" aria-hidden="true" />
+                )}
                 {discountPercent !== null && (
                   <div className="shop-inner-discount-ribbon">
                     <span className="shop-inner-discount-tag">
@@ -566,7 +574,9 @@ export default function ProductDetailClient({
                   src={galleryImages[activeImage] ?? galleryImages[0]}
                   alt={product.title}
                   title={product.title}
-                  className="shop-inner-static-img"
+                  className={`shop-inner-static-img${mainImageLoading ? " is-loading" : ""}`}
+                  onLoad={() => setMainImageLoading(false)}
+                  onError={() => setMainImageLoading(false)}
                   onClick={() => setZoomOpen(true)}
                 />
 

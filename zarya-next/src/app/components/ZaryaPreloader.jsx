@@ -5,7 +5,7 @@ import gsap from "gsap";
 import "../styles/zaryapreloader.css";
 import { WORDMARK_PATHS } from "./zarya-wordmark-paths";
 
-const MINIMUM_DISPLAY_MS = 3000;
+const MINIMUM_DISPLAY_MS = 800;
 const PRELOADER_INTERVAL_MS = 5 * 60 * 60 * 1000;
 const SESSION_KEY = "zaryaPreloader";
 
@@ -36,6 +36,7 @@ export default function ZaryaPreloader({ children, waitForHero = false, alwaysSh
         return;
       }
       window.sessionStorage.setItem(SESSION_KEY, String(Date.now()));
+      setVisible(true);
       setSessionChecked(true);
     } catch {
       // Storage can be unavailable in strict privacy modes; show the loader normally.
@@ -123,7 +124,7 @@ export default function ZaryaPreloader({ children, waitForHero = false, alwaysSh
     } else intro.eventCallback("onComplete", finishWhenMinimumTimeHasPassed);
 
     // Avoid trapping the visitor if a remote banner fails to respond.
-    const safetyTimer = window.setTimeout(finishWhenMinimumTimeHasPassed, waitForHero ? 12000 : 5000);
+    const safetyTimer = window.setTimeout(finishWhenMinimumTimeHasPassed, waitForHero ? 6000 : 1600);
 
     return () => {
       intro.kill();

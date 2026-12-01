@@ -9,7 +9,7 @@ import gsap from "gsap";
 type HeroSlide = { id: string | number; title: string; img: string; mobileImg: string; href: string; delay?: number; promo?: boolean; subtitle?: string; bg?: string; textless?: boolean };
 /* Backend banners are the only hero source. */
 const defaultSlides: HeroSlide[] = [
-  { id: "banner-1", title: "Winter Collection", href: "/shop", img: "/banners/banner-1-desktop.png", mobileImg: "/banners/banner-1-mobile.png", textless: true, promo: true },
+  { id: "banner-1", title: "Winter Collection", href: "/shop", img: "/banners/banner-1-desktop.webp", mobileImg: "/banners/banner-1-mobile.webp", textless: true, promo: true },
 ];
 /*
   {
@@ -201,7 +201,7 @@ const HomeHero = () => {
               <div className="hero-copy-bottom hero-copy-reveal"><span>Designed for your story</span><span>Pakistan · 2026</span></div>
             </div>}
             <div className="hero-split-media">
-              <picture><source media="(max-width: 767px)" srcSet={slide.mobileImg} /><Image src={slide.img} alt={slide.title} title={slide.title} className="hero-slide-img" fill sizes="100vw" priority={index === 0} ref={(element) => { imgRefs.current[index] = element; }} draggable={false} /></picture>
+              <picture><source media="(max-width: 767px)" srcSet={slide.mobileImg} /><Image src={slide.img} alt={slide.title} title={slide.title} className="hero-slide-img" fill sizes="100vw" priority={index === 0} fetchPriority={index === 0 ? "high" : "auto"} ref={(element) => { imgRefs.current[index] = element; }} draggable={false} /></picture>
               {!slide.textless && <div className="hero-media-shade" />}
               {/* <div className="hero-media-top"><span>Premium womenswear</span><span>Zarya Style</span></div> */}
               {!slide.textless && <div className="hero-media-caption"><span>{String(index + 1).padStart(2, "0")}</span><p>{slide.title}</p></div>}

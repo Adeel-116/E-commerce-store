@@ -28,7 +28,7 @@ export default function AppShell({ children }: { children: React.ReactNode }) {
   if (isPreloaderPreview) return <>{children}</>;
 
   return (
-    <ZaryaPreloader waitForHero={pathname === "/"} alwaysShow={pathname === "/"}>
+    <ZaryaPreloader waitForHero={false} alwaysShow={false}>
       <AnalyticsTracker />
       <Suspense fallback={null}><RouteLoadingOverlay /></Suspense>
       <OfferMarquee />

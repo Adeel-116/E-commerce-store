@@ -42,7 +42,7 @@ export default function PremiumFooter() {
           </clipPath>
         </defs>
         <foreignObject width="1600" height="230" clipPath="url(#pf-video-wordmark)">
-          <video className="pf-wordmark-video" autoPlay muted loop playsInline preload="metadata" onLoadedMetadata={(event) => { event.currentTarget.playbackRate = 0.6; }}>
+          <video className="pf-wordmark-video" autoPlay muted loop playsInline preload="none" onLoadedMetadata={(event) => { event.currentTarget.playbackRate = 0.6; }}>
             <source src="/Footer-video.mp4" type="video/mp4" />
           </video>
         </foreignObject>

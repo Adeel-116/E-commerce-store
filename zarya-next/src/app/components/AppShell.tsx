@@ -16,7 +16,6 @@ import OfferMarquee from "./OfferMarquee";
 import RouteLoadingOverlay from "./RouteLoadingOverlay";
 import AnalyticsTracker from "./AnalyticsTracker";
 import ReviewsModal from "./ReviewsModal";
-import ZaryaPreloader from "./ZaryaPreloader";
 
 export default function AppShell({ children }: { children: React.ReactNode }) {
   const pathname = usePathname();
@@ -28,7 +27,7 @@ export default function AppShell({ children }: { children: React.ReactNode }) {
   if (isPreloaderPreview) return <>{children}</>;
 
   return (
-    <ZaryaPreloader waitForHero={false} alwaysShow={false}>
+    <>
       <AnalyticsTracker />
       <Suspense fallback={null}><RouteLoadingOverlay /></Suspense>
       <OfferMarquee />
@@ -47,6 +46,6 @@ export default function AppShell({ children }: { children: React.ReactNode }) {
       <ReviewsModal />
       <WhatsAppFloat />
       <SubscribePopup />
-    </ZaryaPreloader>
+    </>
   );
 }

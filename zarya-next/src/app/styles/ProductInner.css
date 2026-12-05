@@ -177,7 +177,7 @@
     border: none;
     cursor: pointer;
     padding: 4px;
-    z-index: 2;
+    z-index: 4;
     transition: transform 0.15s ease;
     border-radius: 999px;
     width: 34px;
@@ -483,7 +483,7 @@
     border: none;
     cursor: pointer;
     padding: 4px;
-    z-index: 2;
+    z-index: 4;
     transition: transform 0.15s ease;
     border-radius: 999px;
     width: 34px;
@@ -1181,9 +1181,17 @@
     }
     .shop-inner-gallery {
         flex-direction: column-reverse;
+        gap: 14px;
+    }
+    .shop-inner-fixed-image-wrap {
+        width: calc(100% - 30px);
+        flex: 0 0 auto;
+        margin-inline: auto;
     }
     .shop-inner-gallery-thumbs {
         flex-direction: row;
+        gap: 10px;
+        padding-inline: 2px;
         max-height: none;
         overflow-x: auto;
         overflow-y: hidden;
@@ -1297,6 +1305,10 @@
 @media (max-width: 480px) {
     .shop-inner-page-container {
         padding: 0 16px 32px 16px;
+    }
+
+    .shop-inner-fixed-image-wrap {
+        width: calc(100% - 24px);
     }
 
 

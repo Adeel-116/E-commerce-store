@@ -135,3 +135,20 @@ textarea {
 .footer .swiper-pagination-bullet-active {
   background-color: black !important;
 }
+
+/* Keep horizontal section gutters consistent on mobile. */
+@media (max-width: 767px) {
+  :root {
+    --paddinginline: 15px;
+  }
+
+  .cg-section,
+  .category-section,
+  .premium-testimonials,
+  .wa-channel,
+  .circular-nodes-section,
+  .user-profile,
+  .product-reviews {
+    padding-inline: var(--paddinginline) !important;
+  }
+}

@@ -503,7 +503,7 @@
 /* below 768px — large mobile */
 @media (max-width: 767px) {
   .main-news-letter {
-    padding: 40px 24px 44px;
+    padding: 40px 15px 44px;
   }
 
   .footer-promise-box {
@@ -535,7 +535,7 @@
   }
 
   .footer-content {
-    padding: 44px 24px;
+    padding: 44px 15px;
   }
 
   .footer-heading {
@@ -547,7 +547,7 @@
   }
 
   .footer-bottom {
-    padding: 16px 24px;
+    padding: 16px 15px;
   }
 
   .footer-bottom-container {
@@ -566,7 +566,7 @@
 /* below 540px — base mobile */
 @media (max-width: 539px) {
   .main-news-letter {
-    padding: 36px 16px 30px;
+    padding: 36px 15px 30px;
   }
 
 
@@ -590,7 +590,7 @@
   }
 
   .footer-content {
-    padding: 40px 16px;
+    padding: 40px 15px;
   }
 
   .footer-container {
@@ -599,7 +599,7 @@
   }
 
   .footer-bottom {
-    padding: 16px;
+    padding: 16px 15px;
   }
 }
 

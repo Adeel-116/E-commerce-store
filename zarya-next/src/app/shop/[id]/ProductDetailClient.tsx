@@ -129,6 +129,14 @@ export default function ProductDetailClient({
 
   useEffect(() => {
     setMainImageLoading(true);
+    const checkCachedImage = window.setTimeout(() => {
+      const image = document.querySelector<HTMLImageElement>(
+        ".shop-inner-static-img",
+      );
+      if (image?.complete) setMainImageLoading(false);
+    }, 0);
+
+    return () => window.clearTimeout(checkCachedImage);
   }, [activeImage, selectedColor]);
 
   const hasStitchingOptions = !!(
